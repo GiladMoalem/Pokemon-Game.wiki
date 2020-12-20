@@ -11,7 +11,7 @@ Game management will be conducted in the following steps:
 Each edge has a variable called weight. The edge weight affects agent speed. In addition, the agent's speed depends on the value of the Pokemon he eats. That is, as the score he gains increases, his speed increases.
 Grade
 The game score is determined by the Pokemon values that the agents ate. The score appears on the game screen.
-**Algorithm**
+# **Algorithm**
 We built an algorithm that we think will give us a good grade in the game. The algorithm has few steps:
 1. first, we located the agents near the Pokemons that have the highest value. (it happens in init function).
 2. we used "shortstPath" method (that we wrote in the api package) from each agent to every single Pokemon, and we sent the agent to the closest Pokemon. If there are more than one agent that is close to a specific Pokemon, we send one of the agents to this Pokemon, and the rest of them to a different Pokemon. 
