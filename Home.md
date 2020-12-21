@@ -7,6 +7,7 @@ Game management will be conducted in the following steps:
 2. Location of agents to their origin points.
  3. Start of the game.
  4. Continuous management of the agents until the game is over.
+
 ![](https://github.com/GiladMoalem/Pokemon-Game/blob/main/wiki_images/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
 
 # **Speed**
@@ -20,8 +21,7 @@ We built an algorithm that we think will give us a good grade in the game. The a
 
 **How It Works**
 Details of how we built the game:
-1.  
-Step Selection In order to get a reference to the game server, the following method must be run together with the game stage in which you want to play:
+1.  Step Selection In order to get a reference to the game server, the following method must be run together with the game stage in which you want to play:
 game_service game= Game_Server_Ex2.getServer(level_number);
  Following this action, the server builds within it the game board according to the requested step and returns reference to the server, a reference on which we will apply any method related to communication with the server. Then you can get information about the board, information like how many Pokemon and agents there are at that stage. You can also know how the graph looks like (information about the sides and vertices), and know where the Pokemon are located, what type are they and how much they are worth (the value of the Pokemon). To get this information we had to use in the various get methods offered by the server API as detailed in the image above. all the information the server comes in JSON format. when there are two vertices connected in a two-way it means there are two sides between them. The second side will not allow perception of the Pokemon, only the correct side between the two. We know which side of the Pokemon I associated with by the type of the Pokemon. Type with a value of "1" means that the Pokemon is on the side from the lower vertex for you the id value of the vertex.
 2. Location of agents to their starting points: Thanks to the information we have from the previous step, we have made a strategic decision on where to place your agents. Positioning is done by use in startNode int (addAgent).
@@ -32,3 +32,5 @@ The main methods Ex2 class are (the methods we wrote most of our algorithm on):
 Public static void moveAgent (game_service game, directed_weighted_graph gg)- moves each of the agents along the edge, in case the agent is on a node the next destination is chosen (according to the algorithm we wrote).
 private static int nextNode(directed_weighted_graph g, int src)- in this method we wrote most of our algorithm that helps us to get as many points as possible. This method is helping the agent to choose his next node smartly. 
 private void init(game_service game)-this method initialize the game.
+
+![](https://github.com/GiladMoalem/Pokemon-Game/blob/main/wiki_images/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG)
