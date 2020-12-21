@@ -7,6 +7,8 @@ Game management will be conducted in the following steps:
 2. Location of agents to their origin points.
  3. Start of the game.
  4. Continuous management of the agents until the game is over.
+![](https://github.com/GiladMoalem/Pokemon-Game/blob/main/wiki_images/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
+
 # **Speed**
 Each edge has a variable called weight. The edge weight affects agent speed. In addition, the agent's speed depends on the value of the Pokemon he eats. That is, as the score he gains increases, his speed increases.
 Grade
